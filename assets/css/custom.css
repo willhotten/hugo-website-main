@@ -899,6 +899,12 @@ a[title="Will Hotten"] {
   color: #5c674d;
 }
 
+.research-status--updated {
+  padding: 0.18rem 0.5rem;
+  border: 1px solid rgba(63, 98, 18, 0.3);
+  color: var(--site-accent-strong);
+}
+
 .research-card h3 {
   font-family: var(--font-ui);
   font-size: 1.55rem;

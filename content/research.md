@@ -22,7 +22,7 @@ images:
         <span class="research-pill">Featured research</span>
         <span class="research-status">Working paper</span>
         <span class="research-status">2026</span>
-        <span class="research-status">Updated Nov 2026</span>
+        <span class="research-status research-status--updated">Updated Nov 2026</span>
       </div>
       <div class="research-card__tags">
         <span class="research-tag">Innovation</span>
