@@ -22,18 +22,19 @@ images:
         <span class="research-pill">Featured research</span>
         <span class="research-status">Working paper</span>
         <span class="research-status">2026</span>
+        <span class="research-status">Updated Nov 2026</span>
       </div>
       <div class="research-card__tags">
         <span class="research-tag">Innovation</span>
         <span class="research-tag">Finance</span>
         <span class="research-tag">Climate transition</span>
       </div>
-      <h3>Financial Conditions and Green Innovation</h3>
+      <h3>Financial Stress and the Green Frontier: Evidence from Specialized Innovators</h3>
       <p class="research-card__coauthors">With Luca Fornaro, Veronica Guerrieri, and Lucrezia Reichlin</p>
-      <p>This project studies how tighter financial conditions affect specialist green innovators and shape climate-relevant R&amp;D across heterogeneous firms.</p>
+      <p>This paper studies how financial stress affects the direction of innovation, shifting R&amp;D away from firms specialized in green technology.</p>
       <details class="research-abstract">
         <summary class="research-abstract__toggle">Abstract</summary>
-        <p class="research-abstract__text">This paper studies how financial conditions affect research and development (R&amp;D) by firms specialized in green innovation. Using U.S. patent data matched with Compustat, we identify &#8220;green innovators&#8221; as firms with a high cumulative share of green patents. Although they account for a small share of total green patenting, these firms occupy central positions in the green-innovation ecosystem. Estimating firm-level impulse responses to exogenous changes in broad financial conditions, we find that tightening has a disproportionately large and persistent negative effect on the R&amp;D of specialized green innovators. In contrast, R&amp;D by diversified innovators and non-innovators responds only weakly. Green innovators are younger, smaller, and more dependent on external finance, suggesting that financial tightening introduces a systematic bias against upstream green technological development.</p>
+        <p class="research-abstract__text">We study how financial stress affects the direction of innovation. Matching U.S. patents to Compustat, we identify firms specialized in green technology. These firms file only 5% of green patents but are central to the green citation network. Identified shocks to systemic financial stress depress their R&amp;D disproportionately and persistently, while other firms barely respond. The response is concentrated among highly leveraged or loss-making green specialists, regardless of age; diversified innovators with similar balance sheets respond little. This points to prolonged dependence on external finance. Financial stress thus shifts R&amp;D away from firms that move the green frontier.</p>
       </details>
       <div class="research-card__links">
         <a class="research-link" href="/pdfs/green-innovation.pdf">Download draft</a>

@@ -20,6 +20,7 @@
 - LinkedIn button added to homepage hero linking to Will's LinkedIn profile.
 - Paper title case standardised across all research cards on homepage and research page.
 - PDF redirect resolved: `fornaro_2026_financial.pdf` replaced in place with the updated file; old URL remains valid.
+- Featured paper updated (Nov 2026 version): retitled "Financial Stress and the Green Frontier: Evidence from Specialized Innovators", new abstract and summary on homepage and research page, PDF replaced in place at `static/pdfs/green-innovation.pdf` (and the legacy `fornaro_2026_financial.pdf` URL). Subtle "Updated Nov 2026" label added to the meta row via a new optional `updated` field in the homepage `featuredResearch` params.
 
 ## Ticket Status
 - `01 Homepage Hero` — Completed

@@ -92,6 +92,9 @@
             {{ with .year }}
               <span class="research-status">{{ . }}</span>
             {{ end }}
+            {{ with .updated }}
+              <span class="research-status">{{ . }}</span>
+            {{ end }}
           </div>
           <h2>{{ .title }}</h2>
           {{ with .coauthors }}
